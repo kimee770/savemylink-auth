@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>SaveMyLink — 인증 완료</title>
+</head>
+<body>
+  <p>앱으로 돌아가는 중...</p>
+  <script>
+    // Instagram이 붙여준 ?code=... 를 그대로 앱으로 전달
+    var params = window.location.search;
+    window.location.href = "savemylink://oauth/instagram/callback" + params;
+  </script>
+</body>
+</html>
